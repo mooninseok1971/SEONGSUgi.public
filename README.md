@@ -1,9 +1,13 @@
 # SEONGSUgi (성수기)
 
-Official multilingual (EN / KO / JA) overview page for **SEONGSUgi (성수기)** — Socks & Legwear select shop in Seongsu-dong, Seoul.
+Official website for **SEONGSUgi (성수기)**, a sock and legwear select shop in Seongsu-dong, Seoul.
 
-- 1st Store: 성수기 1st 발견 (Bestsellers)
-- 2nd Store: 성수기 2nd 대발견 (Full Lineup · All-Season)
-- 3rd Store: 성수기 3rd 워크런 (Sports Specialist · Gift Wrapping Available)
+- https://seongsugi.com/ (한국어)
+- https://seongsugi.com/en/ (English)
+- https://seongsugi.com/ja/ (日本語)
+
+Stores: 1st 발견, 2nd 대발견, 3rd 워크런 (walKRun)
+
+Keep the `CNAME` file. It connects this site to seongsugi.com.
 
 Instagram: https://www.instagram.com/seongsugi.legwear
